@@ -1,0 +1,9 @@
+# macOS / editor junk
+.DS_Store
+*.swp
+
+# Never commit secrets or local machine state
+home/.config/gh/
+home/.config/fish/fish_variables
+home/.config/niri/dms/outputs.kdl
+home/.config/monitors.xml

@@ -1,0 +1,12 @@
+[org/gnome/desktop/interface]
+accent-color='slate'
+clock-format='12h'
+color-scheme='prefer-dark'
+cursor-theme='Bibata-Modern-Classic'
+cursor-size=24
+document-font-name='Inter 11'
+font-name='Inter 11'
+gtk-theme='adw-gtk3-dark'
+icon-theme='Dux Icons'
+monospace-font-name='JetBrains Mono 11'
+toolkit-accessibility=true

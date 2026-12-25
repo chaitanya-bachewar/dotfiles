@@ -1,0 +1,2 @@
+plugin=jorgebucaran/fisher commit=65805ab file=~/.config/fish/functions/fisher.fish file=~/.config/fish/completions/fisher.fish
+plugin=rose-pine/fish commit=b4ccadd file=~/.config/fish/themes/Ros%C3%A9%20Pine%20Auto.theme file=~/.config/fish/themes/Ros%C3%A9%20Pine%20Dawn.theme file=~/.config/fish/themes/Ros%C3%A9%20Pine%20Moon%20Auto.theme file=~/.config/fish/themes/Ros%C3%A9%20Pine%20Moon.theme file=~/.config/fish/themes/Ros%C3%A9%20Pine.theme file=~/.config/fish/conf.d/rose-pine-pure.fish file=~/.config/fish/conf.d/rose-pine-tide.fish
